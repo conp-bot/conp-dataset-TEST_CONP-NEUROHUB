@@ -1,0 +1,91 @@
+{
+    "title": "TEST CONP-NEUROHUB",
+    "description": "Test for Santiago",
+    "creators": [
+        {
+            "name": "Jennifer Tremblay-Mercier"
+        }
+    ],
+    "version": "1",
+    "types": [
+        {
+            "information": {
+                "value": "dataset"
+            }
+        }
+    ],
+    "licenses": [
+        {
+            "name": {
+                "id": "cc-by-4.0"
+            }
+        }
+    ],
+    "keywords": [
+        {
+            "value": "canadian-open-neuroscience-platform"
+        },
+        {
+            "value": "test 1"
+        },
+        {
+            "value": "test 2"
+        }
+    ],
+    "distributions": [
+        {
+            "size": 308.0,
+            "unit": {
+                "value": "Bytes"
+            },
+            "access": {
+                "landingPage": "https://zenodo.org/record/3336545"
+            },
+            "formats": [
+                "N/A"
+            ]
+        }
+    ],
+    "extraProperties": [
+        {
+            "category": "source",
+            "values": [
+                {
+                    "value": "zenodo"
+                }
+            ]
+        },
+        {
+            "category": "zenodo_record_id",
+            "values": [
+                {
+                    "value": "3336545"
+                }
+            ]
+        },
+        {
+            "category": "files",
+            "values": [
+                {
+                    "value": "1"
+                }
+            ]
+        },
+        {
+            "category": "subjects",
+            "values": [
+                {
+                    "value": "N/A"
+                }
+            ]
+        },
+        {
+            "category": "CONP_status",
+            "values": [
+                {
+                    "value": "CONP"
+                }
+            ]
+        }
+    ]
+}
